@@ -5,6 +5,7 @@
 I build fast, secure, database-backed websites and web systems for clients — from business websites and e-commerce to management systems — with clean design and real results.
 
 - 💼 LinkedIn: [linkedin.com/in/sajida-wajid](https://www.linkedin.com/in/sajida-wajid)
+- 🌐 Portfolio: [sajida-wajid-portfolio.netlify.app](https://sajida-wajid-portfolio.netlify.app)
 - 🎨 Behance: [behance.net/SWGraphicDesigner](https://www.behance.net/SWGraphicDesigner)
 - 📧 Email: sajidawajid867@gmail.com
 - 📍 Mansehra, Pakistan
