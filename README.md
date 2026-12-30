@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Sajida Wajid 👋
 
-<!--
-**sajida-wajid/sajida-wajid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Web Developer · UI/UX & Graphic Designer · Computer Science Teacher**
 
-Here are some ideas to get you started:
+I build fast, secure, database-backed websites and web systems for clients — from business websites and e-commerce to management systems — with clean design and real results.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 LinkedIn: [linkedin.com/in/sajida-wajid](https://www.linkedin.com/in/sajida-wajid)
+- 🎨 Behance: [behance.net/SWGraphicDesigner](https://www.behance.net/SWGraphicDesigner)
+- 📧 Email: sajidawajid867@gmail.com
+- 📍 Mansehra, Pakistan
+
+## Tech Stack
+
+**Frontend:** React · JavaScript · HTML5 · CSS3 · Tailwind CSS · Bootstrap
+**Backend:** Laravel · PHP · Node.js · REST APIs · MySQL · PostgreSQL
+**CMS & Tools:** WordPress · Git · cPanel · Web Hosting · SEO
+**Design:** UI/UX Design · Adobe Photoshop · Adobe Illustrator · Figma
+
+## Featured Work
+
+- **Arabian Pillar** — live client business website
+- **RoomRest** — hostel management system (final-year project)
+- **Hauling Ops** — operations management system
+- 25 design & development projects on [Behance](https://www.behance.net/SWGraphicDesigner)
+
+## About
+
+BSCS graduate (Hazara University) with 5+ years of experience across web development, graphic design and teaching Computer Science. Research interests: web engineering, data-driven systems, applied AI/ML and educational technology.
+
+⭐ Open to freelance projects and collaborations — reach me by email or LinkedIn.
